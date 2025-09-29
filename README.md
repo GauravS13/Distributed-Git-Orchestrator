@@ -10,7 +10,7 @@ _A multi-repository Git orchestration tool that helps manage multiple Git reposi
 
 **📖 Documentation** | **🐛 Report Issues** | **💡 Feature Requests**
 
-> **⚠️ Important**: This tool is run as a Python script. Use `python distributed_git_orchestrator.py <command>` instead of just `dgo <command>`.
+> **⚠️ Important**: This tool is run as a Python script. Use `python distributed_git_orchestrator.py <command>`.
 
 ---
 
