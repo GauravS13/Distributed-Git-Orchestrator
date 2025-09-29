@@ -10,6 +10,8 @@ _A multi-repository Git orchestration tool that helps manage multiple Git reposi
 
 **📖 Documentation** | **🐛 Report Issues** | **💡 Feature Requests**
 
+> **⚠️ Important**: This tool is run as a Python script. Use `python distributed_git_orchestrator.py <command>` instead of just `dgo <command>`.
+
 ---
 
 ## 🌟 Overview
@@ -95,19 +97,19 @@ Development teams working with multiple Git repositories face several common cha
 
 ```bash
 # Initialize workspace and discover repositories
-dgo init ./workspace
+python distributed_git_orchestrator.py init ./workspace
 
 # Check status of all repositories
-dgo status
+python distributed_git_orchestrator.py status
 
 # Create branches across all repositories
-dgo branch feature/new-feature
+python distributed_git_orchestrator.py branch feature/new-feature
 
 # Commit changes across repositories with changes
-dgo commit "Implement new feature"
+python distributed_git_orchestrator.py commit "Implement new feature"
 
 # Merge branches across repositories
-dgo merge develop main
+python distributed_git_orchestrator.py merge develop main
 ```
 
 **Core Features:**
@@ -123,7 +125,7 @@ dgo merge develop main
 
 ```bash
 # Enhanced commit messages with AI (requires transformers)
-dgo commit "Implement new feature"  # May enhance with AI if available
+python distributed_git_orchestrator.py commit "Implement new feature"  # May enhance with AI if available
 ```
 
 **AI Features (Optional):**
@@ -136,7 +138,7 @@ dgo commit "Implement new feature"  # May enhance with AI if available
 
 ```bash
 # Security scan results included in status
-dgo status  # Shows security issues if available
+python distributed_git_orchestrator.py status  # Shows security issues if available
 ```
 
 **Security Features (Optional):**
@@ -149,7 +151,7 @@ dgo status  # Shows security issues if available
 
 ```bash
 # System performance and repository metrics
-dgo analytics
+python distributed_git_orchestrator.py analytics
 ```
 
 **Analytics Features (Optional):**
@@ -163,7 +165,7 @@ dgo analytics
 
 ```bash
 # Deploy with Docker support
-dgo deploy production
+python distributed_git_orchestrator.py deploy production
 ```
 
 **Cloud Features (Optional):**
@@ -176,7 +178,7 @@ dgo deploy production
 
 ```bash
 # Check repository compliance
-dgo compliance
+python distributed_git_orchestrator.py compliance
 ```
 
 **Compliance Features:**
@@ -234,23 +236,24 @@ pip install docker requests pyyaml
 
 ### Basic Usage
 
+**Quick Start:**
 ```bash
-# Initialize workspace (creates .dgo directory)
+# 1. Initialize workspace (creates .dgo directory)
 python distributed_git_orchestrator.py init .
 
-# Check repository status
+# 2. Check repository status
 python distributed_git_orchestrator.py status
 
-# Create branches across all repos
+# 3. Create branches across all repos
 python distributed_git_orchestrator.py branch feature/new-feature
 
-# Commit changes across repositories with changes
+# 4. Commit changes across repositories with changes
 python distributed_git_orchestrator.py commit "Implement new feature"
 
-# Merge branches across repositories
+# 5. Merge branches across repositories
 python distributed_git_orchestrator.py merge develop main
 
-# Check compliance across all repositories
+# 6. Check compliance across all repositories
 python distributed_git_orchestrator.py compliance
 
 # Optional: Show analytics (if dependencies installed)
@@ -259,6 +262,8 @@ python distributed_git_orchestrator.py analytics
 # Optional: Deploy with cloud integration (if dependencies installed)
 python distributed_git_orchestrator.py deploy dev
 ```
+
+**Note**: Always use `python distributed_git_orchestrator.py` - the `dgo` command is not available.
 
 ---
 
